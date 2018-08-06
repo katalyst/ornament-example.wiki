@@ -1,0 +1,19 @@
+### Update Ornament version and clean Gemfile.lock
+
+`bundle update ornament`
+
+Open up the `Gemfile.lock` file and revert any gem versions that have upgraded other than Ornament.
+
+### Generate Ornament
+
+Delete:
+1. app/assets
+1. app/views
+1. app/heleprs
+
+Run `rails generate ornament` and overwrite all by pressing <kbd>a</kbd>.
+
+### Cleanse problem files
+
+1. Delete `uploads_controller`
+1. Check routes that homepage is `as: :styleguide` and we don't need a route for `styleguide#index`
