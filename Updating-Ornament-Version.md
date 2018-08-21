@@ -16,4 +16,4 @@ Run `rails generate ornament` and overwrite all by pressing <kbd>a</kbd>.
 ### Cleanse problem files
 
 1. Delete `uploads_controller`
-1. Check routes that homepage is `as: :styleguide` and we don't need a route for `styleguide#index`
+1. Check routes that homepage is `as: :styleguide` and we don't need a route for `styleguide#index`, remove routes for uploads, remove development conditional around styleguide routes
