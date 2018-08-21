@@ -17,3 +17,7 @@ Run `rails generate ornament` and overwrite all by pressing <kbd>a</kbd>.
 
 1. Delete `uploads_controller`
 1. Check routes that homepage is `as: :styleguide` and we don't need a route for `styleguide#index`, remove routes for uploads, remove development conditional around styleguide routes
+
+### Add jQuery UI support
+
+Follow [the instructions on the site](http://ornament.katalyst.com.au/styleguide/jquery_ui).
