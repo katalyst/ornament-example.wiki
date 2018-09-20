@@ -9,7 +9,7 @@ Open up the `Gemfile.lock` file and revert any gem versions that have upgraded o
 Delete:
 1. app/assets
 1. app/views
-1. app/heleprs
+1. app/helpers
 
 Run `rails generate ornament` and overwrite all by pressing <kbd>a</kbd>.
 
