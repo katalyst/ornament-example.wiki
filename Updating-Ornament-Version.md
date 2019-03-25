@@ -7,7 +7,7 @@ Open up the `Gemfile.lock` file and revert any gem versions that have upgraded o
 ### Generate Ornament
 
 Delete:
-1. app/assets
+1. app/frontend
 1. app/views
 1. app/helpers
 
